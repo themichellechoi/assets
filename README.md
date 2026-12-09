@@ -15,3 +15,12 @@
 | detail_07.png | 타임라인 |
 
 공개 저장소이므로 성인용 자료·프롬프트는 두지 않는다.
+
+## crack/edmund-vale — 에드먼드 베일 (읽히지 않은 편지) 상세설명
+
+| 파일 | 내용 |
+|---|---|
+| ashbury-webtoon.jpg | 웹툰 |
+| ashbury-chronicle-front-page.jpg | 애시베리 크로니클 1면 |
+| ashbury-cast.jpg | 다른 등장인물들 (8명) |
+| ashbury-places.jpg | 세계관 & 장소 (2x2) |
