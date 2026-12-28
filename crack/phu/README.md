@@ -12,6 +12,8 @@
 
 ![페르소나와 시작 장면](./detail_05.jpg)
 
-![단축어와 상태창](./detail_06.jpg)
+![일반판 단축어와 상태창](./detail_06_safe.jpg)
+
+[성인판 단축어와 상태창](./detail_06.jpg) · [일반판 통합본](./detail_full.jpg) · [성인판 통합본](./detail_adult.jpg)
 
 [파인 할로 대학교에서 일곱 명의 잠긴 기록 열기 →](https://pine-hollow-university-phu.gardentomato256.chatgpt.site/)
